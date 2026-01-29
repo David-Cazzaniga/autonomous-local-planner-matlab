@@ -1,0 +1,15 @@
+﻿# MATLAB temporary files
+*.asv
+*.mex*
+*.slxc
+*.log
+slprj/
+
+# Graphics and Video
+*.fig
+*.mp4
+*.png
+*.jpg
+
+# Desktop shortcuts
+.DS_Store
