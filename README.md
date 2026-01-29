@@ -5,6 +5,11 @@ This repository contains the development of a **Local Planner** and **Collision 
 ## Project Objective
 The goal is to design a robust local planning architecture capable of generating safe and feasible trajectories in real-time. The system manages both **lateral planning** (for obstacle avoidance within lane constraints) and **longitudinal planning** (speed profiling based on road curvature and safety constraints).
 
+## System Demonstration
+To visualize the planner's performance across various intersection and avoidance scenarios, please refer to the presentation video:
+
+[**Watch the Project Presentation Video**](https://youtu.be/N1nnSRdbR3Q)
+
 ---
 
 ## System Architecture
