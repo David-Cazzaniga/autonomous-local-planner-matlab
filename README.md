@@ -8,7 +8,7 @@ The goal is to design a robust local planning architecture capable of generating
 ## System Demonstration
 To visualize the planner's performance across various intersection and avoidance scenarios, please refer to the presentation video:
 
-[**Watch the Project Presentation Video**](https://youtu.be/N1nnSRdbR3Q)
+[**Watch the Project Presentation Video**](https://youtu.be/V00cohT1cQ0)
 
 ---
 
